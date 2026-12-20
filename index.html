@@ -16,59 +16,75 @@
 </head>
 <body>
 <header id="bar">
-<div class="grp">
-<button class="tool" data-tool="room">✏ Kalem</button>
-<button class="tool" data-tool="select">Seç</button>
-<button class="tool" data-tool="wall">Duvar</button>
-<button class="tool" data-tool="measure">Ölç</button>
-</div>
-<div class="grp">
-<button class="tog" id="tGrid">Grid</button>
-<button class="tog" id="tSnap">Snap</button>
-<button class="tog" id="tOrtho">Dik</button>
-<button class="tog" id="tDim">Ölçü</button>
-<button class="tog" id="tCol">Çakışma</button>
-<button class="tog" id="tRooms">Oda</button>
-</div>
-<div class="grp" id="levels">
-<select id="floorSel"></select><button id="floorAdd">＋</button><button id="floorDel">✕</button>
-<select id="varSel"></select><button id="varAdd">＋</button><button id="varCmp">⇆</button><button id="varDel">✕</button>
-</div>
-<div class="grp">
-<button id="undo" title="Geri al (Ctrl+Z)">↶</button>
-<button id="redo" title="Yinele (Ctrl+Y)">↷</button>
-<button id="fit">Sığdır</button>
-<button id="b3d">3D</button>
-</div>
 <details id="fileMenu" class="grp">
-<summary>Dosya</summary>
+<summary><svg class="ic" viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14"/></svg><span>Dosya</span></summary>
 <div class="menu">
-<button id="fShare">🔗 Paylaş (link)</button>
+<button id="fShare">Paylaş (link)</button>
 <button id="fSave">Kaydet (.json)</button>
 <button id="fLoad">Aç (.json)</button>
-<button id="fScan">📷 Kağıttan oda</button>
-<button id="fDxf">📐 DXF aç</button>
-<button id="fPng">PNG indir</button>
+<hr>
+<button id="fScan">Kağıttan oda</button>
+<button id="fDxf">DXF aç</button>
+<hr>
+<button id="fSunum">Sunum (PDF)</button>
+<button id="fA3">A3 pafta (PDF)</button>
 <button id="fPdf">PDF indir</button>
-<button id="fA3">📄 A3 pafta (PDF)</button>
-<button id="fDxfOut">📐 DXF kaydet</button>
-<button id="fNew">Yeni plan</button>
+<button id="fPng">PNG indir</button>
+<button id="fDxfOut">DXF kaydet</button>
+<hr>
+<button id="fNew" class="danger">Yeni plan</button>
+</div>
+</details>
+<div class="grp hist">
+<button id="undo" title="Geri al (Ctrl+Z)" aria-label="Geri al"><svg class="ic" viewBox="0 0 20 20"><path d="M7 5 3 9l4 4"/><path d="M3 9h9a5 5 0 0 1 0 10h-2"/></svg></button>
+<button id="redo" title="Yinele (Ctrl+Y)" aria-label="Yinele"><svg class="ic" viewBox="0 0 20 20"><path d="m13 5 4 4-4 4"/><path d="M17 9H8a5 5 0 0 0 0 10h2"/></svg></button>
+</div>
+<div class="seg" id="modeSeg" role="tablist">
+<button id="b2d" class="on" role="tab" aria-selected="true">Plan</button>
+<button id="b3d" role="tab">3D</button>
+<button id="bTk" role="tab">Teknik</button>
+</div>
+<div class="grp" id="levels">
+<select id="floorSel" aria-label="Kat"></select><button id="floorAdd" title="Kat ekle">＋</button><button id="floorDel" title="Katı sil">✕</button>
+<select id="varSel" aria-label="Düzen"></select><button id="varAdd" title="Düzen ekle">＋</button><button id="varCmp" title="Düzenleri karşılaştır">⇆</button><button id="varDel" title="Düzeni sil">✕</button>
+</div>
+<span class="bar-fill"></span>
+<button id="fit" title="Planı sığdır"><svg class="ic" viewBox="0 0 20 20"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></svg><span>Sığdır</span></button>
+<details id="viewMenu" class="grp">
+<summary><svg class="ic" viewBox="0 0 20 20"><path d="M2 10s3-6 8-6 8 6 8 6-3 6-8 6-8-6-8-6z"/><circle cx="10" cy="10" r="2.5"/></svg><span>Görünüm</span></summary>
+<div class="menu sw-menu">
+<button id="fitM" class="m-only">Planı sığdır</button>
+<button class="tog sw" id="tGrid">Izgara</button>
+<button class="tog sw" id="tSnap">Yakalama</button>
+<button class="tog sw" id="tOrtho">Dik çizim</button>
+<button class="tog sw" id="tDim">Ölçüler</button>
+<button class="tog sw" id="tCol">Çakışma uyarısı</button>
+<button class="tog sw" id="tRooms">Oda adları</button>
 </div>
 </details>
 <details id="funMenu" class="grp">
-<summary>⚙ Ayarlar</summary>
+<summary><svg class="ic" viewBox="0 0 20 20"><circle cx="10" cy="10" r="2.6"/><path d="M10 2v2.5M10 15.5V18M2 10h2.5M15.5 10H18M4.3 4.3l1.8 1.8M13.9 13.9l1.8 1.8M4.3 15.7l1.8-1.8M13.9 6.1l1.8-1.8"/></svg><span>Ayarlar</span></summary>
 <div class="menu">
 <div class="mlabel">Tema</div>
 <button id="thDark" data-theme="dark">Normal</button>
-<button id="thBlue" data-theme="blue">📐 Blueprint</button>
-<button id="thSketch" data-theme="sketch">✏️ Eskiz</button>
+<button id="thBlue" data-theme="blue">Blueprint</button>
+<button id="thSketch" data-theme="sketch">Eskiz</button>
 <div class="mlabel">Oda</div>
-<button id="fRandRoom">🎲 Rastgele oda</button>
+<button id="fRandRoom">Rastgele oda</button>
 <button id="fFeng" hidden>☯ Feng shui: yatak analizi</button>
 </div>
 </details>
 <input type="file" id="fileIn" accept=".json,application/json" hidden>
 </header>
+<div id="work">
+<nav id="rail" aria-label="Araçlar">
+<button class="tool" data-tool="select" title="Seç (V)"><svg class="ic" viewBox="0 0 20 20"><path d="M4 3l11 6-5 1.5L8 16z"/></svg><span>Seç</span></button>
+<button class="tool" data-tool="room" title="Duvar çiz (L)"><svg class="ic" viewBox="0 0 20 20"><path d="M3 16V5h9v6h5"/><circle cx="3" cy="16" r="1.3"/><circle cx="17" cy="11" r="1.3"/></svg><span>Duvar</span></button>
+<button class="tool" data-tool="rect" title="Oda (O)"><svg class="ic" viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="12" rx="0.5"/><path d="M3 9h5v7"/></svg><span>Oda</span></button>
+<button id="railCat" title="Eşya ekle"><svg class="ic" viewBox="0 0 20 20"><path d="M3 9h14v6H3zM5 9V6h10v3M4 15v2M16 15v2"/></svg><span>Eşya</span></button>
+<button class="tool" data-tool="wall" title="Duvar düzenle"><svg class="ic" viewBox="0 0 20 20"><path d="M2 8h16v4H2z"/><path d="M6 8v4M10 8v4M14 8v4" opacity=".5"/></svg><span>Düzenle</span></button>
+<button class="tool" data-tool="measure" title="Ölç (M)"><svg class="ic" viewBox="0 0 20 20"><path d="M2 13l11-11 5 5-11 11z"/><path d="M6 9l2 2M9 6l2 2M12 3l2 2"/></svg><span>Ölç</span></button>
+</nav>
 <main id="stage">
 <canvas id="cv"></canvas>
 <aside id="cat" hidden>
@@ -80,6 +96,7 @@
 <div id="catList"></div>
 </aside>
 <div id="status"></div>
+<input id="lenTip" type="text" inputmode="decimal" autocomplete="off" hidden>
 <div id="toast"></div>
 </main>
 <section id="panel">
@@ -91,10 +108,10 @@
 <button class="dir" data-dx="0" data-dy="1">↓</button>
 <button class="dir" data-dx="-1" data-dy="0">←</button>
 <button class="dir" data-dx="0" data-dy="-1">↑</button>
-<button id="rClose">Kapat</button>
-<button id="wEnd">Duvarı bitir</button>
-<button id="rBack">Son noktayı sil</button>
-<button id="rDel" class="danger">Odayı sil</button>
+<button id="rClose">Başa bağla</button>
+<button id="wEnd">Bitir</button>
+<button id="rBack">Son duvarı sil</button>
+<button id="rDel" class="danger">Duvarları sil</button>
 </div>
 <div class="row">
 <label>Son çizgi boyu (cm)</label>
@@ -106,8 +123,9 @@
 </div>
 <div class="sec" id="p-select" hidden>
 <div class="row" id="addRow">
-<button id="catOpen" class="on">＋ Eşya</button>
+<button id="catOpen" class="on"><svg class="ic" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></svg>Eşya</button>
 <button id="selAll">Tümünü seç</button>
+<button id="newEsya"><svg class="ic" viewBox="0 0 20 20"><path d="M4 16l1-4 8-8 3 3-8 8z"/></svg>Eşya çiz</button>
 </div>
 <div class="row" id="roomEdit" hidden>
 <label>Oda</label>
@@ -119,7 +137,7 @@
 <input id="rmWall" type="color" value="#e9e6e1"> <input id="rmWallHex" type="text" size="7" maxlength="9" spellcheck="false" autocomplete="off"> <button id="rmWallX">✕</button>
 <select id="rmWallMat"></select>
 <select id="rmType"></select>
-<button id="rmFurnish" class="on">🪄 Döşe</button>
+<button id="rmFurnish" class="on">Döşe</button>
 <button id="rmClear">Temizle</button>
 </div>
 <div class="row" id="itemEdit" hidden>
@@ -131,6 +149,7 @@
 <input id="er" type="text" inputmode="decimal" size="3" title="Açı">
 <span>°</span>
 <button id="bedHelp" hidden>?</button>
+<button id="eShape" hidden>Şekli düzenle</button>
 <span id="powWrap" hidden>☀ <input id="epow" type="range" min="0" max="300" step="10" value="100"> <span id="epowV">%100</span></span>
 <span id="hgWrap">↕ <input id="ehg" type="text" inputmode="decimal" size="3"> cm</span>
 <select id="emat" hidden></select>
@@ -153,7 +172,8 @@
 <label>Dış duvar <input id="wtExt" type="text" inputmode="decimal" size="3"> cm</label>
 <label>İç duvar <input id="wtInt" type="text" inputmode="decimal" size="3"> cm</label>
 <span id="wallInfo"></span>
-<button id="wallDel" class="danger" disabled>🗑 Duvarı sil</button>
+<span id="wallEdit" hidden><label>Uzunluk <input id="wLen" type="text" inputmode="decimal" size="5"> cm</label> <label>Kalınlık <input id="wThk" type="text" inputmode="decimal" size="3"> cm</label></span>
+<button id="wallDel" class="danger" disabled>Duvarı sil</button>
 </div>
 </div>
 <div class="sec" id="p-measure" hidden>
@@ -162,10 +182,11 @@
 </div>
 </div>
 </section>
+</div>
 <div id="scan" hidden>
 <div class="scan-bar">
 <button id="scClose">✕ Kapat</button>
-<button id="scPick">📷 Fotoğraf</button>
+<button id="scPick">Fotoğraf</button>
 <button id="scManual">Köşeleri elle işaretle</button>
 <button id="scApply" class="on" disabled>Odaya çevir</button>
 <span id="scStatus"></span>
@@ -199,12 +220,12 @@
 <button id="v3Close">✕ Kapat</button>
 <button id="v3Top">Üstten</button>
 <button id="v3Iso">Eğik</button>
-<button id="v3Shot">📸 Render</button>
-<button id="v3ShotAll">📸 Hepsi</button>
-<button id="v3Pt">✨ Gerçek render</button>
-<button id="v3PtSave" hidden>💾</button>
-<button id="v3Hide" title="Duvar gizle">🙈</button><button id="v3ShowWalls" hidden>Duvarları göster</button>
-<button id="v3Brush">🖌</button><input id="v3BrushCol" type="color" value="#e8dccb" hidden><select id="v3BrushFloor" hidden></select>
+<button id="v3Shot">Render</button>
+<button id="v3ShotAll">Tüm kameralar</button>
+<button id="v3Pt">Gerçek render</button>
+<button id="v3PtSave" hidden>Kaydet</button>
+<button id="v3Hide" title="Duvar gizle">Duvar gizle</button><button id="v3ShowWalls" hidden>Duvarları göster</button>
+<button id="v3Brush">Boya</button><input id="v3BrushCol" type="color" value="#e8dccb" hidden><select id="v3BrushFloor" hidden></select>
 <select id="v3Views"></select><button id="v3ViewAdd">＋</button><button id="v3ViewDel" disabled>✕</button>
 <label>☀ <input id="v3Sun" type="range" min="5" max="21" step="0.25" value="14"> <span id="v3SunV">14:00</span></label>
 <label>Yön <input id="v3North" type="range" min="0" max="345" step="15" value="0"></label>
@@ -216,6 +237,7 @@
 <div class="scan-main"><canvas id="v3Cv"></canvas></div>
 </div>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/","three/examples/jsm/":"https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/","three-mesh-bvh":"https://cdn.jsdelivr.net/npm/three-mesh-bvh@0.9.16/build/index.module.js","three-gpu-pathtracer":"https://cdn.jsdelivr.net/npm/three-gpu-pathtracer@0.0.27/build/index.module.js"}}</script>
+<script src="ui.js"></script>
 <script src="app.js"></script>
 <script src="scan.js"></script>
 <script src="dxf.js"></script>
@@ -229,5 +251,7 @@
 </div>
 <script src="view3d.js"></script>
 <script src="fun.js"></script>
+<script src="teknik.js"></script>
+<script src="esya.js"></script>
 </body>
 </html>
