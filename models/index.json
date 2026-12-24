@@ -5,8 +5,8 @@
   "d": 200,
   "h": 112,
   "slice": [
-   22,
-   22,
+   20,
+   20,
    0,
    0,
    45,
@@ -22,7 +22,8 @@
    "pillow",
    "throw",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "sofa_3": {
   "kind": "sofa",
@@ -35,7 +36,7 @@
    0,
    0,
    30,
-   10
+   16
   ],
   "uniform": false,
   "roles": [
@@ -43,7 +44,8 @@
    "main_dk",
    "throw",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "bed_1": {
   "kind": "bed",
@@ -68,7 +70,8 @@
    "pillow",
    "throw",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "nightstand": {
   "kind": "nightstand",
@@ -85,11 +88,12 @@
   ],
   "uniform": false,
   "roles": [
+   "dark",
    "gold",
    "main",
-   "wood",
-   "wood_dk"
-  ]
+   "wood"
+  ],
+  "fab": ""
  },
  "wardrobe_2": {
   "kind": "wardrobe",
@@ -106,12 +110,12 @@
   ],
   "uniform": false,
   "roles": [
+   "dark",
    "lacquer",
    "main",
-   "metal",
-   "wood",
-   "wood_dk"
-  ]
+   "metal"
+  ],
+  "fab": ""
  },
  "wardrobe_3": {
   "kind": "wardrobe",
@@ -128,12 +132,12 @@
   ],
   "uniform": false,
   "roles": [
+   "dark",
    "lacquer",
    "main",
-   "metal",
-   "wood",
-   "wood_dk"
-  ]
+   "metal"
+  ],
+  "fab": ""
  },
  "wardrobe_4": {
   "kind": "wardrobe",
@@ -150,12 +154,12 @@
   ],
   "uniform": false,
   "roles": [
+   "dark",
    "lacquer",
    "main",
-   "metal",
-   "wood",
-   "wood_dk"
-  ]
+   "metal"
+  ],
+  "fab": ""
  },
  "cabinet_1": {
   "kind": "cabinet",
@@ -163,8 +167,8 @@
   "d": 40,
   "h": 90,
   "slice": [
-   6,
-   6,
+   8,
+   8,
    0,
    0,
    6,
@@ -172,11 +176,12 @@
   ],
   "uniform": false,
   "roles": [
-   "gold",
+   "dark",
    "main",
    "metal",
    "wood"
-  ]
+  ],
+  "fab": "wood"
  },
  "cabinet_2": {
   "kind": "cabinet",
@@ -193,11 +198,12 @@
   ],
   "uniform": false,
   "roles": [
-   "gold",
+   "dark",
    "main",
    "metal",
    "wood"
-  ]
+  ],
+  "fab": "wood"
  },
  "cabinet_3": {
   "kind": "cabinet",
@@ -214,11 +220,12 @@
   ],
   "uniform": false,
   "roles": [
-   "gold",
+   "dark",
    "main",
    "metal",
    "wood"
-  ]
+  ],
+  "fab": "wood"
  },
  "sofa_1": {
   "kind": "sofa",
@@ -231,14 +238,15 @@
    0,
    0,
    30,
-   10
+   16
   ],
   "uniform": false,
   "roles": [
    "main",
    "main_dk",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "sofa_2": {
   "kind": "sofa",
@@ -251,7 +259,7 @@
    0,
    0,
    30,
-   10
+   16
   ],
   "uniform": false,
   "roles": [
@@ -259,7 +267,8 @@
    "main_dk",
    "throw",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "sofaL": {
   "kind": "sofaL",
@@ -272,7 +281,7 @@
    0,
    0,
    95,
-   10
+   16
   ],
   "uniform": false,
   "roles": [
@@ -280,7 +289,8 @@
    "main_dk",
    "throw",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "table": {
   "kind": "table",
@@ -288,18 +298,18 @@
   "d": 90,
   "h": 75,
   "slice": [
-   12,
-   12,
+   14,
+   14,
    0,
    0,
-   12,
-   12
+   14,
+   14
   ],
   "uniform": false,
   "roles": [
-   "main",
-   "wood_dk"
-  ]
+   "main"
+  ],
+  "fab": "wood"
  },
  "round_dining": {
   "kind": "round",
@@ -316,10 +326,9 @@
   ],
   "uniform": true,
   "roles": [
-   "main",
-   "metal",
-   "wood_dk"
-  ]
+   "main"
+  ],
+  "fab": "wood"
  },
  "round_coffee": {
   "kind": "round",
@@ -336,9 +345,14 @@
   ],
   "uniform": true,
   "roles": [
-   "main",
-   "wood_dk"
-  ]
+   "metal",
+   "stone",
+   "wood"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "desk": {
   "kind": "desk",
@@ -355,10 +369,12 @@
   ],
   "uniform": false,
   "roles": [
+   "dark",
    "main",
    "metal",
    "white"
-  ]
+  ],
+  "fab": "wood"
  },
  "chair": {
   "kind": "chair",
@@ -376,9 +392,10 @@
   "uniform": false,
   "roles": [
    "main",
-   "wood",
+   "main_dk",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "stool": {
   "kind": "stool",
@@ -397,7 +414,8 @@
   "roles": [
    "main",
    "metal"
-  ]
+  ],
+  "fab": "leather"
  },
  "tv": {
   "kind": "tv",
@@ -405,8 +423,8 @@
   "d": 40,
   "h": 120,
   "slice": [
-   12,
-   12,
+   14,
+   14,
    0,
    0,
    6,
@@ -414,11 +432,17 @@
   ],
   "uniform": false,
   "roles": [
+   "book2",
+   "book3",
+   "book4",
+   "book5",
+   "dark",
+   "gold",
    "main",
-   "metal",
    "screen",
    "wood"
-  ]
+  ],
+  "fab": ""
  },
  "fridge": {
   "kind": "fridge",
@@ -435,9 +459,13 @@
   ],
   "uniform": false,
   "roles": [
+   "chrome",
+   "dark",
    "main",
+   "rubber",
    "steel"
-  ]
+  ],
+  "fab": ""
  },
  "washer": {
   "kind": "washer",
@@ -456,11 +484,11 @@
   "roles": [
    "chrome",
    "dark",
-   "glass",
    "main",
    "screen",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "counter_1": {
   "kind": "counter",
@@ -482,7 +510,11 @@
    "steel",
    "stone",
    "white"
-  ]
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "counter_2": {
   "kind": "counter",
@@ -504,7 +536,11 @@
    "steel",
    "stone",
    "white"
-  ]
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "counter_3": {
   "kind": "counter",
@@ -526,7 +562,11 @@
    "steel",
    "stone",
    "white"
-  ]
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "counter_4": {
   "kind": "counter",
@@ -548,7 +588,11 @@
    "steel",
    "stone",
    "white"
-  ]
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "counter_5": {
   "kind": "counter",
@@ -570,7 +614,11 @@
    "steel",
    "stone",
    "white"
-  ]
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "fireplace": {
   "kind": "fireplace",
@@ -578,8 +626,8 @@
   "d": 60,
   "h": 240,
   "slice": [
-   20,
-   20,
+   22,
+   22,
    0,
    0,
    6,
@@ -590,8 +638,16 @@
    "dark",
    "fire",
    "main",
-   "wood_dk"
-  ]
+   "metal",
+   "rubber",
+   "stone",
+   "wood_dk",
+   "wood_lt"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "stove": {
   "kind": "stove",
@@ -608,10 +664,16 @@
   ],
   "uniform": true,
   "roles": [
+   "dark",
    "fire",
+   "glass",
    "main",
-   "metal"
-  ]
+   "metal",
+   "steel",
+   "wood_dk",
+   "wood_lt"
+  ],
+  "fab": ""
  },
  "toilet": {
   "kind": "toilet",
@@ -631,7 +693,8 @@
    "chrome",
    "main",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "basin": {
   "kind": "basin",
@@ -639,8 +702,8 @@
   "d": 45,
   "h": 175,
   "slice": [
-   8,
-   8,
+   10,
+   10,
    0,
    0,
    6,
@@ -650,11 +713,12 @@
   "roles": [
    "ceramic",
    "chrome",
+   "dark",
    "main",
    "metal",
-   "mirror",
-   "white"
-  ]
+   "mirror"
+  ],
+  "fab": ""
  },
  "shower": {
   "kind": "shower",
@@ -662,19 +726,20 @@
   "d": 90,
   "h": 210,
   "slice": [
-   10,
-   10,
+   12,
+   12,
    0,
    0,
-   10,
-   10
+   12,
+   12
   ],
   "uniform": false,
   "roles": [
    "chrome",
    "glass",
    "main"
-  ]
+  ],
+  "fab": ""
  },
  "bathtub": {
   "kind": "bathtub",
@@ -682,18 +747,19 @@
   "d": 75,
   "h": 58,
   "slice": [
-   20,
-   20,
+   35,
+   35,
    0,
    0,
-   10,
-   10
+   16,
+   16
   ],
   "uniform": false,
   "roles": [
    "chrome",
    "main"
-  ]
+  ],
+  "fab": ""
  },
  "shelf_book": {
   "kind": "shelf",
@@ -715,9 +781,11 @@
    "book3",
    "book4",
    "book5",
-   "main",
-   "wood_dk"
-  ]
+   "canvas",
+   "ceramic",
+   "main"
+  ],
+  "fab": "wood"
  },
  "shelf_wall": {
   "kind": "shelf",
@@ -725,8 +793,8 @@
   "d": 20,
   "h": 165,
   "slice": [
-   6,
-   6,
+   14,
+   14,
    0,
    0,
    2,
@@ -736,11 +804,13 @@
   "roles": [
    "book1",
    "book2",
+   "book4",
    "book5",
    "ceramic",
    "main",
    "metal"
-  ]
+  ],
+  "fab": "wood"
  },
  "plant_big": {
   "kind": "plant",
@@ -760,7 +830,8 @@
    "main",
    "plant",
    "plant2",
-   "soil"
+   "soil",
+   "wood_dk"
   ]
  },
  "plant_small": {
@@ -801,9 +872,9 @@
   "roles": [
    "bulb",
    "gold",
-   "metal",
    "shade"
-  ]
+  ],
+  "fab": ""
  },
  "lamp_table": {
   "kind": "lamp",
@@ -824,7 +895,8 @@
    "gold",
    "main",
    "shade"
-  ]
+  ],
+  "fab": ""
  },
  "sconce": {
   "kind": "sconce",
@@ -844,7 +916,8 @@
    "bulb",
    "gold",
    "shade"
-  ]
+  ],
+  "fab": ""
  },
  "ceiling_flush": {
   "kind": "ceiling",
@@ -862,8 +935,9 @@
   "uniform": true,
   "roles": [
    "bulb",
-   "white"
-  ]
+   "gold"
+  ],
+  "fab": ""
  },
  "chandelier": {
   "kind": "ceiling",
@@ -882,7 +956,8 @@
   "roles": [
    "bulb",
    "gold"
-  ]
+  ],
+  "fab": ""
  },
  "spot": {
   "kind": "spot",
@@ -901,7 +976,8 @@
   "roles": [
    "bulb",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "curtain": {
   "kind": "curtain",
@@ -920,7 +996,8 @@
   "roles": [
    "main",
    "metal"
-  ]
+  ],
+  "fab": "linen"
  },
  "rug": {
   "kind": "rug",
@@ -937,10 +1014,10 @@
   ],
   "uniform": false,
   "roles": [
-   "linen",
    "main",
    "main_dk"
-  ]
+  ],
+  "fab": "boucle"
  },
  "art": {
   "kind": "art",
@@ -948,19 +1025,20 @@
   "d": 4,
   "h": 67.5,
   "slice": [
-   6,
-   6,
-   6,
-   6,
+   9,
+   9,
+   9,
+   9,
    0,
    0
   ],
   "uniform": false,
   "roles": [
    "canvas",
-   "white",
-   "wood_dk"
-  ]
+   "pillow",
+   "wood"
+  ],
+  "fab": ""
  },
  "door_frame": {
   "kind": "door",
@@ -978,7 +1056,8 @@
   "uniform": false,
   "roles": [
    "lacquer"
-  ]
+  ],
+  "fab": ""
  },
  "door_leaf": {
   "kind": "door",
@@ -986,8 +1065,8 @@
   "d": 4,
   "h": 203,
   "slice": [
-   12,
-   12,
+   14,
+   14,
    0,
    0,
    0,
@@ -997,7 +1076,8 @@
   "roles": [
    "main",
    "steel"
-  ]
+  ],
+  "fab": ""
  },
  "window_1": {
   "kind": "window",
@@ -1005,10 +1085,10 @@
   "d": 20,
   "h": 120,
   "slice": [
-   8,
-   8,
-   8,
-   8,
+   12,
+   12,
+   12,
+   12,
    0,
    0
   ],
@@ -1016,10 +1096,12 @@
   "roles": [
    "glass",
    "main",
+   "rubber",
    "steel",
    "stone",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "window_2": {
   "kind": "window",
@@ -1027,10 +1109,10 @@
   "d": 20,
   "h": 120,
   "slice": [
-   8,
-   8,
-   8,
-   8,
+   12,
+   12,
+   12,
+   12,
    0,
    0
   ],
@@ -1038,10 +1120,12 @@
   "roles": [
    "glass",
    "main",
+   "rubber",
    "steel",
    "stone",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "slide_door": {
   "kind": "slide",
@@ -1049,10 +1133,10 @@
   "d": 20,
   "h": 210,
   "slice": [
-   10,
-   10,
+   12,
+   12,
    0,
-   8,
+   10,
    0,
    0
   ],
@@ -1060,8 +1144,10 @@
   "roles": [
    "glass",
    "main",
+   "rubber",
    "steel"
-  ]
+  ],
+  "fab": ""
  },
  "stair_tread": {
   "kind": "stairs",
@@ -1069,17 +1155,22 @@
   "d": 28,
   "h": 4,
   "slice": [
-   3,
-   3,
+   4,
+   4,
    0,
    0,
-   0,
-   0
+   5,
+   3
   ],
   "uniform": false,
   "roles": [
+   "dark",
    "main"
-  ]
+  ],
+  "fab": "",
+  "tex": {
+   "main": "wood"
+  }
  },
  "cat": {
   "kind": "cat",
@@ -1096,9 +1187,10 @@
   ],
   "uniform": true,
   "roles": [
-   "book1",
+   "eye",
    "main",
    "main_dk",
+   "nose",
    "screen",
    "white"
   ]
@@ -1121,7 +1213,7 @@
    "dark",
    "main",
    "rubber",
-   "white"
+   "steel"
   ]
  },
  "counter_sink": {
@@ -1130,19 +1222,19 @@
   "d": 42,
   "h": 30,
   "slice": [
-   8,
-   8,
+   9,
+   9,
    0,
    0,
-   6,
-   6
+   9,
+   9
   ],
   "uniform": false,
   "roles": [
    "chrome",
-   "metal",
    "steel"
-  ]
+  ],
+  "fab": ""
  },
  "counter_hob": {
   "kind": "counter",
@@ -1161,8 +1253,10 @@
   "roles": [
    "dark",
    "screen",
+   "steel",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "plant_monstera": {
   "kind": "plant",
@@ -1221,6 +1315,7 @@
   ],
   "uniform": true,
   "roles": [
+   "dark",
    "main",
    "plant",
    "plant2",
@@ -1247,7 +1342,9 @@
    "flower2",
    "main",
    "plant",
-   "soil"
+   "plant2",
+   "soil",
+   "wood"
   ]
  },
  "plant_lavender": {
@@ -1266,8 +1363,10 @@
   "uniform": true,
   "roles": [
    "flower",
+   "flower2",
    "main",
    "plant",
+   "plant2",
    "soil"
   ]
  },
@@ -1287,8 +1386,10 @@
   "uniform": true,
   "roles": [
    "flower",
+   "flower2",
    "main",
    "plant",
+   "plant2",
    "soil"
   ]
  },
@@ -1309,9 +1410,11 @@
   "roles": [
    "flower",
    "flower2",
+   "linen",
    "main",
    "plant",
-   "soil"
+   "soil",
+   "stone"
   ]
  },
  "plant_peace": {
@@ -1348,14 +1451,15 @@
    0,
    0,
    30,
-   10
+   26
   ],
   "uniform": false,
   "roles": [
    "main",
    "main_dk",
    "wood_dk"
-  ]
+  ],
+  "fab": "leather"
  },
  "sofa_round": {
   "kind": "sofa",
@@ -1363,25 +1467,26 @@
   "d": 95,
   "h": 74,
   "slice": [
-   44,
-   44,
+   46,
+   46,
    0,
    0,
-   34,
-   10
+   38,
+   44
   ],
   "uniform": false,
   "roles": [
    "gold",
    "main",
    "main_dk"
-  ]
+  ],
+  "fab": "velvet"
  },
  "chair_wood": {
   "kind": "chair",
   "w": 45,
-  "d": 45,
-  "h": 90,
+  "d": 47,
+  "h": 88,
   "slice": [
    6,
    6,
@@ -1393,12 +1498,13 @@
   "uniform": false,
   "roles": [
    "main"
-  ]
+  ],
+  "fab": "wood"
  },
  "chair_uphol": {
   "kind": "chair",
   "w": 48,
-  "d": 52,
+  "d": 56,
   "h": 95,
   "slice": [
    8,
@@ -1411,14 +1517,16 @@
   "uniform": false,
   "roles": [
    "main",
+   "main_dk",
    "wood_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "chair_metal": {
   "kind": "chair",
-  "w": 44,
-  "d": 46,
-  "h": 86,
+  "w": 46,
+  "d": 50,
+  "h": 82,
   "slice": [
    6,
    6,
@@ -1431,13 +1539,14 @@
   "roles": [
    "main",
    "metal"
-  ]
+  ],
+  "fab": "wood"
  },
  "chair_office": {
   "kind": "chair",
-  "w": 62,
-  "d": 62,
-  "h": 105,
+  "w": 64,
+  "d": 64,
+  "h": 108,
   "slice": [
    0,
    0,
@@ -1452,7 +1561,8 @@
    "main",
    "metal",
    "rubber"
-  ]
+  ],
+  "fab": "mesh"
  },
  "bed_wood": {
   "kind": "bed",
@@ -1460,8 +1570,8 @@
   "d": 200,
   "h": 100,
   "slice": [
-   22,
-   22,
+   16,
+   16,
    0,
    0,
    45,
@@ -1474,9 +1584,9 @@
    "mattress",
    "pillow",
    "throw",
-   "wood",
-   "wood_dk"
-  ]
+   "wood"
+  ],
+  "fab": ""
  },
  "bed_metal": {
   "kind": "bed",
@@ -1484,8 +1594,8 @@
   "d": 200,
   "h": 110,
   "slice": [
-   24,
-   24,
+   16,
+   16,
    0,
    0,
    45,
@@ -1494,14 +1604,15 @@
   "uniform": false,
   "roles": [
    "duvet",
+   "gold",
    "linen",
-   "main",
    "mattress",
    "metal",
    "pillow",
    "throw",
    "wood_dk"
-  ]
+  ],
+  "fab": ""
  },
  "nightstand_leg": {
   "kind": "nightstand",
@@ -1518,10 +1629,14 @@
   ],
   "uniform": false,
   "roles": [
+   "book1",
+   "book2",
+   "book5",
    "gold",
    "main",
-   "wood"
-  ]
+   "wood_dk"
+  ],
+  "fab": "wood"
  },
  "nightstand_open": {
   "kind": "nightstand",
@@ -1538,10 +1653,16 @@
   ],
   "uniform": false,
   "roles": [
+   "book1",
+   "book3",
+   "book4",
+   "book5",
+   "ceramic",
+   "dark",
    "main",
-   "metal",
    "white"
-  ]
+  ],
+  "fab": "wood"
  },
  "rug_kilim": {
   "kind": "rug",
@@ -1558,10 +1679,12 @@
   ],
   "uniform": false,
   "roles": [
+   "linen",
    "main",
    "main_dk",
    "throw"
-  ]
+  ],
+  "fab": "linen"
  },
  "rug_round": {
   "kind": "rug",
@@ -1580,7 +1703,8 @@
   "roles": [
    "main",
    "main_dk"
-  ]
+  ],
+  "fab": "linen"
  },
  "rug_shag": {
   "kind": "rug",
@@ -1598,7 +1722,8 @@
   "uniform": false,
   "roles": [
    "main"
-  ]
+  ],
+  "fab": "boucle"
  },
  "curtain_tulle": {
   "kind": "curtain",
@@ -1617,7 +1742,8 @@
   "roles": [
    "metal",
    "sheer"
-  ]
+  ],
+  "fab": ""
  },
  "curtain_blind": {
   "kind": "curtain",
@@ -1636,7 +1762,8 @@
   "roles": [
    "main",
    "white"
-  ]
+  ],
+  "fab": "linen"
  },
  "lamp_arc": {
   "kind": "lamp",
@@ -1654,10 +1781,14 @@
   "uniform": true,
   "roles": [
    "bulb",
-   "chrome",
+   "gold",
    "shade",
    "stone"
-  ]
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
  },
  "lamp_tripod": {
   "kind": "lamp",
@@ -1675,10 +1806,11 @@
   "uniform": true,
   "roles": [
    "bulb",
-   "metal",
+   "gold",
    "shade",
    "wood"
-  ]
+  ],
+  "fab": ""
  },
  "lamp_paper": {
   "kind": "lamp",
@@ -1697,11 +1829,53 @@
   "roles": [
    "bulb",
    "metal",
-   "shade",
-   "white"
-  ]
+   "shade"
+  ],
+  "fab": ""
  },
  "table_marble": {
+  "kind": "table",
+  "w": 160,
+  "d": 90,
+  "h": 75,
+  "slice": [
+   30,
+   30,
+   0,
+   0,
+   14,
+   14
+  ],
+  "uniform": false,
+  "roles": [
+   "gold",
+   "stone"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "table_wood": {
+  "kind": "table",
+  "w": 180,
+  "d": 90,
+  "h": 76,
+  "slice": [
+   30,
+   30,
+   0,
+   0,
+   14,
+   14
+  ],
+  "uniform": false,
+  "roles": [
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "table_glass": {
   "kind": "table",
   "w": 160,
   "d": 90,
@@ -1716,46 +1890,11 @@
   ],
   "uniform": false,
   "roles": [
-   "metal",
-   "stone"
-  ]
- },
- "table_wood": {
-  "kind": "table",
-  "w": 180,
-  "d": 90,
-  "h": 76,
-  "slice": [
-   16,
-   16,
-   0,
-   0,
-   12,
-   12
-  ],
-  "uniform": false,
-  "roles": [
-   "main"
-  ]
- },
- "table_glass": {
-  "kind": "table",
-  "w": 160,
-  "d": 90,
-  "h": 75,
-  "slice": [
-   12,
-   12,
-   0,
-   0,
-   12,
-   12
-  ],
-  "uniform": false,
-  "roles": [
    "glass",
-   "metal"
-  ]
+   "metal",
+   "wood"
+  ],
+  "fab": ""
  },
  "ac": {
   "kind": "ac",
@@ -1763,8 +1902,8 @@
   "d": 25,
   "h": 30,
   "slice": [
-   12,
-   12,
+   14,
+   14,
    0,
    0,
    0,
@@ -1774,8 +1913,10 @@
   "roles": [
    "dark",
    "screen",
+   "steel",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "dishwasher": {
   "kind": "dishwasher",
@@ -1793,11 +1934,12 @@
   "uniform": false,
   "roles": [
    "chrome",
+   "dark",
    "main",
    "screen",
-   "steel",
    "white"
-  ]
+  ],
+  "fab": ""
  },
  "oven": {
   "kind": "oven",
@@ -1817,8 +1959,10 @@
    "chrome",
    "dark",
    "main",
+   "metal",
    "screen"
-  ]
+  ],
+  "fab": ""
  },
  "hallstand": {
   "kind": "hallstand",
@@ -1835,11 +1979,15 @@
   ],
   "uniform": false,
   "roles": [
+   "canvas",
+   "ceramic",
+   "dark",
    "gold",
    "main",
-   "wood",
-   "wood_dk"
-  ]
+   "throw",
+   "wood"
+  ],
+  "fab": ""
  },
  "pouf": {
   "kind": "pouf",
@@ -1858,6 +2006,2559 @@
   "roles": [
    "main",
    "main_dk"
+  ],
+  "fab": "leather"
+ },
+ "chair_shell": {
+  "kind": "chair",
+  "w": 48,
+  "d": 53,
+  "h": 82,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main",
+   "metal",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "chair_tub": {
+  "kind": "chair",
+  "w": 58,
+  "d": 58,
+  "h": 80,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main",
+   "metal"
+  ],
+  "fab": "velvet"
+ },
+ "pouf_tuft": {
+  "kind": "pouf",
+  "w": 55,
+  "d": 55,
+  "h": 44,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main",
+   "main_dk",
+   "wood_dk"
+  ],
+  "fab": "velvet"
+ },
+ "pouf_knit": {
+  "kind": "pouf",
+  "w": 55,
+  "d": 55,
+  "h": 38,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main"
+  ],
+  "fab": "knit"
+ },
+ "pouf_drum": {
+  "kind": "pouf",
+  "w": 50,
+  "d": 50,
+  "h": 44,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "dark",
+   "gold",
+   "main"
+  ],
+  "fab": "velvet"
+ },
+ "sofa_cloud_1": {
+  "kind": "sofa",
+  "w": 100,
+  "d": 95,
+  "h": 74,
+  "slice": [
+   34,
+   34,
+   0,
+   0,
+   34,
+   30
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main"
+  ],
+  "fab": "boucle"
+ },
+ "sofa_cloud_2": {
+  "kind": "sofa",
+  "w": 170,
+  "d": 95,
+  "h": 74,
+  "slice": [
+   34,
+   34,
+   0,
+   0,
+   34,
+   30
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main"
+  ],
+  "fab": "boucle"
+ },
+ "sofa_cloud": {
+  "kind": "sofa",
+  "w": 230,
+  "d": 95,
+  "h": 74,
+  "slice": [
+   34,
+   34,
+   0,
+   0,
+   34,
+   30
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main"
+  ],
+  "fab": "boucle"
+ },
+ "sofa_oak_1": {
+  "kind": "sofa",
+  "w": 78,
+  "d": 84,
+  "h": 82,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   16,
+   16
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "wood"
+  ],
+  "fab": "linen"
+ },
+ "sofa_oak_2": {
+  "kind": "sofa",
+  "w": 145,
+  "d": 84,
+  "h": 82,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   16,
+   16
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "wood"
+  ],
+  "fab": "linen"
+ },
+ "sofa_oak": {
+  "kind": "sofa",
+  "w": 205,
+  "d": 84,
+  "h": 82,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   16,
+   16
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "wood"
+  ],
+  "fab": "linen"
+ },
+ "sofaL_cloud": {
+  "kind": "sofaL",
+  "w": 250,
+  "d": 170,
+  "h": 74,
+  "slice": [
+   34,
+   95,
+   0,
+   0,
+   95,
+   30
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main"
+  ],
+  "fab": "boucle"
+ },
+ "sofaL_slim": {
+  "kind": "sofaL",
+  "w": 250,
+  "d": 170,
+  "h": 76,
+  "slice": [
+   16,
+   95,
+   0,
+   0,
+   95,
+   14
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "metal"
+  ],
+  "fab": "leather"
+ },
+ "sofa_wing": {
+  "kind": "sofa",
+  "w": 76,
+  "d": 78,
+  "h": 109,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "gold",
+   "main",
+   "main_dk",
+   "wood_dk"
+  ],
+  "fab": "velvet"
+ },
+ "sofa_wing_m": {
+  "kind": "sofa",
+  "w": 74,
+  "d": 80,
+  "h": 100,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main",
+   "main_dk",
+   "throw",
+   "wood"
+  ],
+  "fab": "boucle"
+ },
+ "sofa_barrel": {
+  "kind": "sofa",
+  "w": 78,
+  "d": 76,
+  "h": 74,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "dark",
+   "gold",
+   "main",
+   "main_dk"
+  ],
+  "fab": "velvet"
+ },
+ "sofa_slim_1": {
+  "kind": "sofa",
+  "w": 85,
+  "d": 90,
+  "h": 76,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   20,
+   14
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "metal"
+  ],
+  "fab": "leather"
+ },
+ "sofa_slim_2": {
+  "kind": "sofa",
+  "w": 160,
+  "d": 90,
+  "h": 76,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   20,
+   14
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "metal"
+  ],
+  "fab": "leather"
+ },
+ "sofa_slim": {
+  "kind": "sofa",
+  "w": 220,
+  "d": 90,
+  "h": 76,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   20,
+   14
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "metal"
+  ],
+  "fab": "leather"
+ },
+ "sofa_chester_1": {
+  "kind": "sofa",
+  "w": 100,
+  "d": 92,
+  "h": 76,
+  "slice": [
+   36,
+   36,
+   0,
+   0,
+   30,
+   26
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "wood_dk"
+  ],
+  "fab": "leather"
+ },
+ "sofa_chester_2": {
+  "kind": "sofa",
+  "w": 165,
+  "d": 92,
+  "h": 76,
+  "slice": [
+   36,
+   36,
+   0,
+   0,
+   30,
+   26
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "main_dk",
+   "wood_dk"
+  ],
+  "fab": "leather"
+ },
+ "sofa_round_1": {
+  "kind": "sofa",
+  "w": 95,
+  "d": 95,
+  "h": 74,
+  "slice": [
+   46,
+   46,
+   0,
+   0,
+   38,
+   44
+  ],
+  "uniform": false,
+  "roles": [
+   "gold",
+   "main",
+   "main_dk"
+  ],
+  "fab": "velvet"
+ },
+ "sofa_round_2": {
+  "kind": "sofa",
+  "w": 165,
+  "d": 95,
+  "h": 74,
+  "slice": [
+   46,
+   46,
+   0,
+   0,
+   38,
+   44
+  ],
+  "uniform": false,
+  "roles": [
+   "gold",
+   "main",
+   "main_dk"
+  ],
+  "fab": "velvet"
+ },
+ "fridge_side": {
+  "kind": "fridge",
+  "w": 91,
+  "d": 72,
+  "h": 180,
+  "slice": [
+   10,
+   10,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "chrome",
+   "dark",
+   "main",
+   "rubber",
+   "screen"
+  ],
+  "fab": ""
+ },
+ "fridge_retro": {
+  "kind": "fridge",
+  "w": 60,
+  "d": 66,
+  "h": 160,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   10,
+   10
+  ],
+  "uniform": false,
+  "roles": [
+   "chrome",
+   "main"
+  ],
+  "fab": ""
+ },
+ "toilet_wall": {
+  "kind": "toilet",
+  "w": 40,
+  "d": 58,
+  "h": 112,
+  "slice": [
+   6,
+   6,
+   0,
+   0,
+   10,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "chrome",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": ""
+ },
+ "basin_bowl": {
+  "kind": "basin",
+  "w": 80,
+  "d": 46,
+  "h": 182,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "ceramic",
+   "gold",
+   "mirror",
+   "stone",
+   "wood"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "basin_ped": {
+  "kind": "basin",
+  "w": 56,
+  "d": 46,
+  "h": 86,
+  "slice": [
+   10,
+   10,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "chrome",
+   "main"
+  ],
+  "fab": ""
+ },
+ "shower_black": {
+  "kind": "shower",
+  "w": 90,
+  "d": 90,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   12,
+   12
+  ],
+  "uniform": false,
+  "roles": [
+   "glass",
+   "main",
+   "metal"
+  ],
+  "fab": ""
+ },
+ "bathtub_free": {
+  "kind": "bathtub",
+  "w": 170,
+  "d": 75,
+  "h": 58,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "chrome",
+   "main"
+  ],
+  "fab": ""
+ },
+ "bathtub_claw": {
+  "kind": "bathtub",
+  "w": 170,
+  "d": 75,
+  "h": 72,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "chrome",
+   "gold",
+   "main"
+  ],
+  "fab": ""
+ },
+ "wardrobe_flat_2": {
+  "kind": "wardrobe",
+  "w": 100,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "lacquer",
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "wardrobe_flat_3": {
+  "kind": "wardrobe",
+  "w": 150,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "lacquer",
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "wardrobe_flat_4": {
+  "kind": "wardrobe",
+  "w": 200,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "lacquer",
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "wardrobe_slide_2": {
+  "kind": "wardrobe",
+  "w": 100,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "lacquer",
+   "main",
+   "metal",
+   "mirror"
+  ],
+  "fab": ""
+ },
+ "wardrobe_slide_3": {
+  "kind": "wardrobe",
+  "w": 150,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "lacquer",
+   "main",
+   "metal",
+   "mirror"
+  ],
+  "fab": ""
+ },
+ "wardrobe_slide_4": {
+  "kind": "wardrobe",
+  "w": 200,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "lacquer",
+   "main",
+   "metal",
+   "mirror"
+  ],
+  "fab": ""
+ },
+ "wardrobe_open_2": {
+  "kind": "wardrobe",
+  "w": 100,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book5",
+   "canvas",
+   "dark",
+   "duvet",
+   "linen",
+   "main",
+   "metal",
+   "throw"
+  ],
+  "fab": "wood"
+ },
+ "wardrobe_open_3": {
+  "kind": "wardrobe",
+  "w": 150,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book5",
+   "canvas",
+   "dark",
+   "duvet",
+   "linen",
+   "main",
+   "metal",
+   "throw"
+  ],
+  "fab": "wood"
+ },
+ "wardrobe_open_4": {
+  "kind": "wardrobe",
+  "w": 200,
+  "d": 60,
+  "h": 210,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   8,
+   8
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book5",
+   "canvas",
+   "dark",
+   "duvet",
+   "linen",
+   "main",
+   "metal",
+   "throw"
+  ],
+  "fab": "wood"
+ },
+ "cabinet_drawer_1": {
+  "kind": "cabinet",
+  "w": 50,
+  "d": 40,
+  "h": 90,
+  "slice": [
+   8,
+   8,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "gold",
+   "main",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "cabinet_drawer_2": {
+  "kind": "cabinet",
+  "w": 100,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   8,
+   8,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "gold",
+   "main",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "cabinet_drawer_3": {
+  "kind": "cabinet",
+  "w": 150,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   8,
+   8,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "gold",
+   "main",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "cabinet_glass_1": {
+  "kind": "cabinet",
+  "w": 50,
+  "d": 40,
+  "h": 190,
+  "slice": [
+   8,
+   8,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book4",
+   "book5",
+   "ceramic",
+   "dark",
+   "glass",
+   "gold",
+   "main",
+   "white",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "cabinet_glass_2": {
+  "kind": "cabinet",
+  "w": 100,
+  "d": 60,
+  "h": 190,
+  "slice": [
+   8,
+   8,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book3",
+   "book4",
+   "book5",
+   "ceramic",
+   "dark",
+   "glass",
+   "gold",
+   "main",
+   "white",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "cabinet_glass_3": {
+  "kind": "cabinet",
+  "w": 150,
+  "d": 60,
+  "h": 190,
+  "slice": [
+   8,
+   8,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book3",
+   "book4",
+   "book5",
+   "ceramic",
+   "dark",
+   "glass",
+   "gold",
+   "main",
+   "white",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "table_oval": {
+  "kind": "table",
+  "w": 180,
+  "d": 95,
+  "h": 75,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "round_tulip": {
+  "kind": "round",
+  "w": 110,
+  "d": 110,
+  "h": 74,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main",
+   "stone"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "round_drum": {
+  "kind": "round",
+  "w": 120,
+  "d": 120,
+  "h": 75,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "round_flute": {
+  "kind": "round",
+  "w": 70,
+  "d": 70,
+  "h": 38,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "dark",
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "round_tray": {
+  "kind": "round",
+  "w": 55,
+  "d": 55,
+  "h": 50,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "gold",
+   "main"
+  ],
+  "fab": ""
+ },
+ "round_stone": {
+  "kind": "round",
+  "w": 80,
+  "d": 80,
+  "h": 34,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "stone"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "desk_leg": {
+  "kind": "desk",
+  "w": 120,
+  "d": 60,
+  "h": 76,
+  "slice": [
+   14,
+   14,
+   0,
+   0,
+   10,
+   10
+  ],
+  "uniform": false,
+  "roles": [
+   "gold",
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "desk_metal": {
+  "kind": "desk",
+  "w": 140,
+  "d": 65,
+  "h": 75,
+  "slice": [
+   20,
+   20,
+   0,
+   0,
+   10,
+   10
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "metal"
+  ],
+  "fab": "wood"
+ },
+ "desk_stand": {
+  "kind": "desk",
+  "w": 140,
+  "d": 70,
+  "h": 74,
+  "slice": [
+   30,
+   30,
+   0,
+   0,
+   10,
+   10
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "screen",
+   "white"
+  ],
+  "fab": "wood"
+ },
+ "shelf_metal": {
+  "kind": "shelf",
+  "w": 90,
+  "d": 35,
+  "h": 185,
+  "slice": [
+   6,
+   6,
+   0,
+   0,
+   3,
+   3
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book3",
+   "book4",
+   "book5",
+   "canvas",
+   "ceramic",
+   "main",
+   "metal"
+  ],
+  "fab": "wood"
+ },
+ "shelf_cube": {
+  "kind": "shelf",
+  "w": 120,
+  "d": 35,
+  "h": 120,
+  "slice": [
+   6,
+   6,
+   0,
+   0,
+   2,
+   2
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book3",
+   "book4",
+   "book5",
+   "canvas",
+   "ceramic",
+   "dark",
+   "main"
+  ],
+  "fab": ""
+ },
+ "stool_wood": {
+  "kind": "stool",
+  "w": 40,
+  "d": 40,
+  "h": 72,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main"
+  ],
+  "fab": "wood"
+ },
+ "stool_back": {
+  "kind": "stool",
+  "w": 46,
+  "d": 48,
+  "h": 98,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "gold",
+   "main",
+   "metal"
+  ],
+  "fab": "velvet"
+ },
+ "tv_slat": {
+  "kind": "tv",
+  "w": 180,
+  "d": 42,
+  "h": 118,
+  "slice": [
+   14,
+   14,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "ceramic",
+   "dark",
+   "main",
+   "screen"
+  ],
+  "fab": "wood"
+ },
+ "tv_float": {
+  "kind": "tv",
+  "w": 200,
+  "d": 35,
+  "h": 145,
+  "slice": [
+   20,
+   20,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "book1",
+   "book2",
+   "book3",
+   "ceramic",
+   "dark",
+   "lacquer",
+   "main",
+   "screen"
+  ],
+  "fab": "wood"
+ },
+ "bed_tuft_1": {
+  "kind": "bed",
+  "w": 90,
+  "d": 200,
+  "h": 124,
+  "slice": [
+   20,
+   20,
+   0,
+   0,
+   45,
+   25
+  ],
+  "uniform": false,
+  "roles": [
+   "duvet",
+   "linen",
+   "main",
+   "main_dk",
+   "mattress",
+   "pillow",
+   "throw",
+   "wood_dk"
+  ],
+  "fab": "velvet"
+ },
+ "bed_tuft": {
+  "kind": "bed",
+  "w": 160,
+  "d": 200,
+  "h": 124,
+  "slice": [
+   20,
+   20,
+   0,
+   0,
+   45,
+   25
+  ],
+  "uniform": false,
+  "roles": [
+   "duvet",
+   "linen",
+   "main",
+   "main_dk",
+   "mattress",
+   "pillow",
+   "throw",
+   "wood_dk"
+  ],
+  "fab": "velvet"
+ },
+ "bed_wood_1": {
+  "kind": "bed",
+  "w": 90,
+  "d": 200,
+  "h": 100,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   45,
+   25
+  ],
+  "uniform": false,
+  "roles": [
+   "duvet",
+   "linen",
+   "mattress",
+   "pillow",
+   "throw",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "bed_metal_1": {
+  "kind": "bed",
+  "w": 90,
+  "d": 200,
+  "h": 110,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   45,
+   25
+  ],
+  "uniform": false,
+  "roles": [
+   "duvet",
+   "gold",
+   "linen",
+   "mattress",
+   "metal",
+   "pillow",
+   "throw",
+   "wood_dk"
+  ],
+  "fab": ""
+ },
+ "bed_low_1": {
+  "kind": "bed",
+  "w": 90,
+  "d": 200,
+  "h": 80,
+  "slice": [
+   20,
+   20,
+   0,
+   0,
+   45,
+   25
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "duvet",
+   "linen",
+   "main",
+   "main_dk",
+   "mattress",
+   "pillow",
+   "throw",
+   "wood"
+  ],
+  "fab": "boucle"
+ },
+ "bed_low": {
+  "kind": "bed",
+  "w": 160,
+  "d": 200,
+  "h": 80,
+  "slice": [
+   20,
+   20,
+   0,
+   0,
+   45,
+   25
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "duvet",
+   "linen",
+   "main",
+   "main_dk",
+   "mattress",
+   "pillow",
+   "throw",
+   "wood"
+  ],
+  "fab": "boucle"
+ },
+ "nightstand_round": {
+  "kind": "nightstand",
+  "w": 45,
+  "d": 45,
+  "h": 50,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "dark",
+   "gold",
+   "main",
+   "stone"
+  ],
+  "fab": "wood"
+ },
+ "counter_shaker_1": {
+  "kind": "counter",
+  "w": 60,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "gold",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_shaker_2": {
+  "kind": "counter",
+  "w": 120,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "gold",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_shaker_3": {
+  "kind": "counter",
+  "w": 180,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "gold",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_shaker_4": {
+  "kind": "counter",
+  "w": 240,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "gold",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_shaker_5": {
+  "kind": "counter",
+  "w": 300,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "gold",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_wood_1": {
+  "kind": "counter",
+  "w": 60,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "wood",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_wood_2": {
+  "kind": "counter",
+  "w": 120,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "wood",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_wood_3": {
+  "kind": "counter",
+  "w": 180,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "wood",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_wood_4": {
+  "kind": "counter",
+  "w": 240,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "wood",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "counter_wood_5": {
+  "kind": "counter",
+  "w": 300,
+  "d": 60,
+  "h": 90,
+  "slice": [
+   4,
+   4,
+   0,
+   0,
+   4,
+   4
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "stone",
+   "white"
+  ],
+  "fab": "wood",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "lamp_read": {
+  "kind": "lamp",
+  "w": 45,
+  "d": 32,
+  "h": 145,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "main",
+   "metal"
+  ],
+  "fab": ""
+ },
+ "lamp_mush": {
+  "kind": "lamp",
+  "w": 28,
+  "d": 28,
+  "h": 36,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "main",
+   "shade"
+  ],
+  "fab": ""
+ },
+ "lamp_globe": {
+  "kind": "lamp",
+  "w": 22,
+  "d": 22,
+  "h": 32,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "gold",
+   "stone"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "sconce_globe": {
+  "kind": "sconce",
+  "w": 16,
+  "d": 18,
+  "h": 26,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "gold"
+  ],
+  "fab": ""
+ },
+ "sconce_line": {
+  "kind": "sconce",
+  "w": 9,
+  "d": 9,
+  "h": 60,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "gold"
+  ],
+  "fab": ""
+ },
+ "ceiling_dome": {
+  "kind": "ceiling",
+  "w": 45,
+  "d": 45,
+  "h": 26,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "dark",
+   "gold"
+  ],
+  "fab": ""
+ },
+ "ceiling_rattan": {
+  "kind": "ceiling",
+  "w": 55,
+  "d": 55,
+  "h": 34,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "dark",
+   "wood"
+  ],
+  "fab": ""
+ },
+ "ceiling_ring": {
+  "kind": "ceiling",
+  "w": 80,
+  "d": 80,
+  "h": 30,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "gold"
+  ],
+  "fab": ""
+ },
+ "ceiling_line": {
+  "kind": "ceiling",
+  "w": 110,
+  "d": 26,
+  "h": 40,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "bulb",
+   "dark",
+   "gold",
+   "shade"
+  ],
+  "fab": ""
+ },
+ "rug_stripe": {
+  "kind": "rug",
+  "w": 200,
+  "d": 140,
+  "h": 1.6,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   16,
+   16
+  ],
+  "uniform": false,
+  "roles": [
+   "linen",
+   "main",
+   "main_dk",
+   "throw"
+  ],
+  "fab": "linen"
+ },
+ "rug_persian": {
+  "kind": "rug",
+  "w": 200,
+  "d": 140,
+  "h": 1.6,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   16,
+   16
+  ],
+  "uniform": false,
+  "roles": [
+   "linen",
+   "main",
+   "main_dk",
+   "throw"
+  ],
+  "fab": "linen"
+ },
+ "rug_modern": {
+  "kind": "rug",
+  "w": 200,
+  "d": 140,
+  "h": 1.6,
+  "slice": [
+   16,
+   16,
+   0,
+   0,
+   16,
+   16
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "main_dk",
+   "throw"
+  ],
+  "fab": "boucle"
+ },
+ "curtain_double": {
+  "kind": "curtain",
+  "w": 160,
+  "d": 12,
+  "h": 240,
+  "slice": [
+   46,
+   46,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "metal",
+   "sheer"
+  ],
+  "fab": "linen"
+ },
+ "curtain_roman": {
+  "kind": "curtain",
+  "w": 160,
+  "d": 12,
+  "h": 240,
+  "slice": [
+   12,
+   12,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "main",
+   "white"
+  ],
+  "fab": "linen"
+ },
+ "plant_palm": {
+  "kind": "plant",
+  "w": 90,
+  "d": 90,
+  "h": 180,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main",
+   "plant",
+   "plant2",
+   "soil"
   ]
+ },
+ "plant_rubber": {
+  "kind": "plant",
+  "w": 48,
+  "d": 48,
+  "h": 110,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "main",
+   "plant",
+   "plant2",
+   "soil",
+   "wood_dk"
+  ]
+ },
+ "plant_pampas": {
+  "kind": "plant",
+  "w": 45,
+  "d": 45,
+  "h": 125,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "flower",
+   "flower2",
+   "main",
+   "wood_lt"
+  ]
+ },
+ "door_flat": {
+  "kind": "door",
+  "w": 88,
+  "d": 4,
+  "h": 203,
+  "slice": [
+   14,
+   14,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "main",
+   "steel"
+  ],
+  "fab": "",
+  "tex": {
+   "main": "wood"
+  }
+ },
+ "door_glass": {
+  "kind": "door",
+  "w": 88,
+  "d": 4,
+  "h": 203,
+  "slice": [
+   14,
+   14,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "glass",
+   "main",
+   "steel"
+  ],
+  "fab": ""
+ },
+ "fireplace_modern": {
+  "kind": "fireplace",
+  "w": 130,
+  "d": 60,
+  "h": 240,
+  "slice": [
+   22,
+   22,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "fire",
+   "main",
+   "metal",
+   "rubber",
+   "stone",
+   "wood_dk",
+   "wood_lt"
+  ],
+  "fab": ""
+ },
+ "fireplace_brick": {
+  "kind": "fireplace",
+  "w": 130,
+  "d": 60,
+  "h": 240,
+  "slice": [
+   20,
+   20,
+   0,
+   0,
+   6,
+   6
+  ],
+  "uniform": false,
+  "roles": [
+   "dark",
+   "fire",
+   "main",
+   "main_dk",
+   "metal",
+   "rubber",
+   "stone",
+   "white",
+   "wood_dk",
+   "wood_lt"
+  ],
+  "fab": "",
+  "tex": {
+   "stone": "marble"
+  }
+ },
+ "stove_cast": {
+  "kind": "stove",
+  "w": 58,
+  "d": 48,
+  "h": 230,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "fire",
+   "gold",
+   "main"
+  ],
+  "fab": ""
+ },
+ "art_black": {
+  "kind": "art",
+  "w": 90,
+  "d": 4,
+  "h": 67.5,
+  "slice": [
+   6,
+   6,
+   6,
+   6,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "canvas",
+   "metal"
+  ],
+  "fab": ""
+ },
+ "art_canvas": {
+  "kind": "art",
+  "w": 90,
+  "d": 4,
+  "h": 67.5,
+  "slice": [
+   4,
+   4,
+   4,
+   4,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "canvas",
+   "linen"
+  ],
+  "fab": ""
+ },
+ "art_trio": {
+  "kind": "art",
+  "w": 130,
+  "d": 4,
+  "h": 97.5,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": false,
+  "roles": [
+   "canvas",
+   "pillow",
+   "wood_dk"
+  ],
+  "fab": ""
+ },
+ "dis_cinar": {
+  "kind": "env",
+  "w": 420,
+  "d": 420,
+  "h": 640,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "plant",
+   "plant2",
+   "plant_ic",
+   "wood_dk"
+  ],
+  "fab": ""
+ },
+ "dis_hus": {
+  "kind": "env",
+  "w": 260,
+  "d": 260,
+  "h": 720,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "dark",
+   "plant",
+   "plant2",
+   "plant_ic",
+   "white"
+  ],
+  "fab": ""
+ },
+ "dis_selvi": {
+  "kind": "env",
+  "w": 130,
+  "d": 130,
+  "h": 700,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "plant",
+   "plant2",
+   "plant_ic",
+   "wood_dk"
+  ],
+  "fab": ""
+ },
+ "dis_fistik": {
+  "kind": "env",
+  "w": 560,
+  "d": 560,
+  "h": 760,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "plant",
+   "plant2",
+   "plant_ic",
+   "wood_dk"
+  ],
+  "fab": ""
+ },
+ "dis_cali": {
+  "kind": "env",
+  "w": 120,
+  "d": 120,
+  "h": 105,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "flower",
+   "plant",
+   "plant2",
+   "plant_ic"
+  ],
+  "fab": ""
+ },
+ "dis_cicek": {
+  "kind": "env",
+  "w": 60,
+  "d": 60,
+  "h": 48,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "flower",
+   "flower2",
+   "plant"
+  ],
+  "fab": ""
+ },
+ "dis_ot": {
+  "kind": "env",
+  "w": 40,
+  "d": 40,
+  "h": 20,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "plant",
+   "plant2"
+  ],
+  "fab": ""
+ },
+ "dis_bina_a": {
+  "kind": "env",
+  "w": 1320,
+  "d": 1000,
+  "h": 1500,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "book1",
+   "bulb",
+   "main",
+   "metal",
+   "screen",
+   "stone",
+   "white"
+  ],
+  "fab": ""
+ },
+ "dis_bina_b": {
+  "kind": "env",
+  "w": 1000,
+  "d": 1000,
+  "h": 2100,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "book1",
+   "bulb",
+   "main",
+   "metal",
+   "screen",
+   "stone",
+   "white"
+  ],
+  "fab": ""
+ },
+ "dis_bina_c": {
+  "kind": "env",
+  "w": 1650,
+  "d": 1000,
+  "h": 2700,
+  "slice": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "uniform": true,
+  "roles": [
+   "book1",
+   "bulb",
+   "main",
+   "metal",
+   "screen",
+   "stone",
+   "white"
+  ],
+  "fab": ""
  }
 }

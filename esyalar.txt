@@ -4,6 +4,7 @@
 #   kategori yazılmazsa türüne göre seçilir (Yatak odası, Salon, Yemek & çalışma, Mutfak,
 #   Banyo, Aydınlatma, Dekor & bitki, Kapı & pencere, Diğer)
 #   en ve boy santimetre (küsurat için nokta kullan: 45.5)
+#   tür:tip yazılırsa o tiple eklenir (ör. sofa:sofa_wing)
 #   # ile başlayan satırlar ve boş satırlar dikkate alınmaz
 #   Hatalı bir satır olursa sadece o satır atlanır, uygulama çalışmaya devam eder.
 #
@@ -42,12 +43,17 @@ Tek kişilik yatak, 90, 200, bed
 Komodin, 45, 40, nightstand
 Gardırop, 200, 60, wardrobe
 Dolap, 100, 60, cabinet
+Şifonyer, 100, 45, cabinet:cabinet_drawer
+Vitrin, 100, 40, cabinet:cabinet_glass
 Üçlü koltuk, 220, 90, sofa
 Tekli koltuk, 90, 90, sofa
+Berjer, 76, 78, sofa:sofa_wing
 L koltuk, 250, 170, sofaL
 Yemek masası, 160, 90, table
+Oval masa, 180, 95, table:table_oval
 Yuvarlak masa, 100, 100, round
 Kahve masası, 30, 30, round
+Orta sehpa, 80, 80, round:round_stone
 Çalışma masası, 120, 60, desk
 Sandalye, 45, 45, chair
 TV ünitesi, 150, 40, tv
@@ -73,9 +79,12 @@ Masa lambası, 25, 25, lamp
 Duvar lambası, 30, 15, sconce
 Avize, 80, 80, ceiling
 Tavan lambası, 40, 40, ceiling
+Sarkıt, 45, 45, ceiling:ceiling_dome
+Masa üstü sarkıt, 110, 26, ceiling:ceiling_line
 Spot lamba, 10, 10, spot
 LED şerit, 200, 5, led
 Tablo, 90, 4, art
+Üçlü tablo, 130, 4, art:art_trio
 Kamera, 30, 20, camera
 Kedi, 50, 20, cat
 Robot süpürge, 35, 35, robot
@@ -84,6 +93,7 @@ Asma kat, 300, 200, mezz
 Kitaplık, 80, 30, shelf
 Duvar rafı, 80, 20, shelf
 Saksı çiçeği, 40, 40, plant
+Palmiye, 90, 90, plant:plant_palm
 Küçük çiçek, 20, 20, plant
 Perde, 160, 12, curtain
 Özel, 100, 100, box
