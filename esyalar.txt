@@ -34,7 +34,23 @@
 #   bathtub     küvet                      box         düz kutu
 #   ac          klima (yükseklik = duvardaki alt kenar)     dishwasher  bulaşık makinesi
 #   oven        fırın (üstü ocaklı)        hallstand   portmanto (ayakkabılık + askı)
-#   pouf        puf
+#   pouf        puf                        mirror      ayna
+#   bench       bench                      vanity      makyaj masası
+#   bunk        ranza                      crib        beşik
+#   tent        oyun çadırı                console     dresuar
+#   shoecab     ayakkabılık                barcart     bar arabası
+#   divider     paravan                    piano       piyano
+#   guitar      gitar                      clock       duvar saati
+#   pc          bilgisayar (masa üstü)     upper       üst dolap (yükseklik = alt kenar)
+#   hood        davlumbaz                  tall        boy dolap
+#   island      mutfak adası               microwave   mikrodalga
+#   coffee      kahve makinesi             towel       havlupan
+#   dryer       kurutma makinesi           hamper      çamaşır sepeti
+#   radiator    radyatör                   dog         köpek
+#   treadmill   koşu bandı                 bike        bisiklet
+#   swing       salıncak koltuk            lounger     şezlong
+#   parasol     şemsiye                    picnic      piknik masası
+#   bbq         barbekü
 #
 # Örnek:  Kahve masası, 60, 60, round
 
@@ -102,3 +118,37 @@ Bulaşık makinesi, 60, 60, dishwasher
 Fırın, 60, 60, oven
 Portmanto, 100, 35, hallstand
 Puf, 50, 50, pouf
+Boy aynası, 70, 12, mirror
+Duvar aynası, 70, 4, mirror:mirror_round
+Bench, 120, 42, bench
+Makyaj masası, 100, 45, vanity
+Ranza, 98, 208, bunk
+Beşik, 128, 68, crib
+Oyun çadırı, 120, 120, tent
+Dresuar, 120, 35, console
+Ayakkabılık, 80, 28, shoecab
+Bar arabası, 75, 42, barcart
+Paravan, 170, 36, divider
+Piyano, 150, 60, piano
+Gitar, 42, 34, guitar
+Duvar saati, 40, 4, clock
+Salıncak koltuk, 105, 105, swing
+Bilgisayar, 62, 44, pc
+Üst dolap, 120, 35, upper
+Davlumbaz, 60, 48, hood
+Boy dolap (ankastre), 60, 60, tall
+Mutfak adası, 180, 90, island
+Mikrodalga, 50, 36, microwave
+Kahve makinesi, 30, 38, coffee
+Havlupan, 50, 12, towel
+Kurutma makinesi, 60, 60, dryer
+Çamaşır sepeti, 44, 34, hamper
+Radyatör, 100, 11, radiator
+Tavan vantilatörü, 130, 130, ceiling:ceiling_fan
+Köpek, 34, 62, dog
+Koşu bandı, 80, 178, treadmill
+Bisiklet, 50, 172, bike
+Şezlong, 68, 195, lounger
+Şemsiye, 280, 280, parasol
+Piknik masası, 180, 156, picnic
+Barbekü, 130, 58, bbq
